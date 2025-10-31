@@ -6,18 +6,27 @@ Dataset source (original):
 - IBM / Kaggle Telco Customer Churn dataset (7043 rows). Example: https://www.kaggle.com/datasets/blastchar/telco-customer-churn
 - IBM code pattern & data: https://github.com/IBM/telco-customer-churn-on-icp4d
 
-This repo includes a locally-hosted CSV (data/telecom_customer_churn.csv) matching the schema of the IBM/Kaggle dataset.
+This repo includes a locally-hosted CSV (telecom_customer_churn.csv) matching the schema of the IBM/Kaggle dataset.
 
-## Structure
-```
-Customer_Churn_Prediction/
-├── data/telecom_customer_churn.csv
-├── notebooks/churn_prediction.ipynb
-├── models/ (contains saved model if you train locally)
-├── requirements.txt
-└── README.md
-```
+## 🧰 Tech Stack
+- Python (Pandas, NumPy, Scikit-learn)
+- Matplotlib, Seaborn (Visualization)
+- Logistic Regression, Random Forest, XGBoost
+- Jupyter Notebook
 
-## How to run
-1. pip install -r requirements.txt
-2. Open notebooks/churn_prediction.ipynb and run cells. Notebook trains Logistic Regression, Random Forest, and XGBoost and saves best model to models/best_model.pkl
+## 🧩 Steps Involved
+1. Data Preprocessing  
+2. Exploratory Data Analysis (EDA)  
+3. Feature Encoding  
+4. Model Training & Comparison  
+5. Evaluation (Confusion Matrix, ROC-AUC)  
+6. Model Saving using Pickle
+
+
+## 👨‍💻 Author
+**Shivanand Kumar**  
+Data Scientist | Machine Learning | SQL | Power BI | Python  
+📧 [shivanandkumarsharma3264@gmail.com] 
+🔗 [LinkedIn Profile](https://www.linkedin.com/in/shivanand-kumar-73bb87192/)
+
+
